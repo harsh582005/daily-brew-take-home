@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "title": "A little more coffee for your cart",
+  "message": "Flat 15% off with code BREW15",
+  "startDate": "2026-01-01",
+  "endDate": "2027-12-31",
+  "code": "BREW15"
+}

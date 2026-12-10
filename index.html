@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f4ed" />
+    <title>Daily Brew | Cold brew, made easy</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Daily Brew home"><span class="brand-mark">db</span> daily brew</a>
+      <span class="top-note">Good coffee. No guesswork.</span>
+      <button class="bag" type="button" aria-label="Shopping bag, 0 items">Bag <span>0</span></button>
+    </header>
+
+    <main>
+      <div class="offer" id="offer" hidden aria-live="polite"></div>
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="#">Shop</a><span>/</span><a href="#">Cold brew</a><span>/</span><span id="crumb-name">Product</span></nav>
+
+      <section class="product-layout" aria-labelledby="product-title">
+        <div class="product-visual" aria-label="Product illustration">
+          <div class="visual-top"><span>SMALL BATCH</span><span>READY TO SIP</span></div>
+          <div class="bottle" aria-hidden="true"><div class="bottle-cap"></div><div class="bottle-neck"></div><div class="bottle-body"><div class="bottle-label"><span class="label-brand">daily<br/>brew</span><span class="label-line"></span><span class="label-type" id="visual-flavour">CLASSIC<br/>COLD BREW</span><span class="label-size">200 ml</span></div></div></div>
+          <div class="visual-caption"><span>BREWED SLOW. DRINK EASY.</span><span id="visual-pack">6 × 200 ml</span></div>
+        </div>
+
+        <div class="product-info">
+          <p class="eyebrow" id="product-eyebrow">SLOW STEEPED · READY TO DRINK</p>
+          <h1 id="product-title">Loading product…</h1>
+          <div class="rating"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><span id="rating-text"></span></div>
+          <p class="description" id="product-description"></p>
+          <div class="price-row"><strong id="price"></strong><s id="mrp"></s><span class="save-pill" id="saving"></span></div>
+          <p class="tax-note">Inclusive of all taxes</p>
+          <div class="quantity-line"><span>Pack size</span><strong id="pack-size"></strong><span class="stock"><i></i> In stock</span></div>
+          <button class="add-button" type="button">Add to bag <span id="button-price"></span></button>
+          <p class="shipping-note">☼ &nbsp; Freshly packed · Ships in 1–2 business days</p>
+          <div class="benefits" id="benefits"></div>
+        </div>
+      </section>
+
+      <section class="details-grid">
+        <article class="detail-card"><p class="eyebrow">WHAT'S INSIDE</p><h2>Simple is better.</h2><p id="ingredients"></p></article>
+        <article class="detail-card"><p class="eyebrow">HOW TO ENJOY</p><h2>Make it yours.</h2><p id="serving"></p></article>
+      </section>
+
+      <section class="faq-section"><div><p class="eyebrow">GOOD TO KNOW</p><h2>A few quick answers.</h2></div><div class="faq-list" id="faqs"></div></section>
+
+      <section class="reviews" aria-labelledby="reviews-heading"><div class="review-score"><p class="eyebrow">THE DAILY SIP</p><h2 id="reviews-heading">Coffee people approve.</h2><div class="big-score" id="review-score"></div><p id="review-count"></p></div><div class="review-quotes" id="reviews"></div></section>
+
+      <section class="product-switch"><span>Curious about another roast?</span><label for="product-select">Explore <select id="product-select" aria-label="Choose a product"></select></label></section>
+    </main>
+    <footer><a class="brand" href="./"><span class="brand-mark">db</span> daily brew</a><span>Made for the everyday coffee ritual.</span></footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

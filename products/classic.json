@@ -1,0 +1,25 @@
+{
+  "id": "classic",
+  "name": "Daily Brew Classic Cold Brew, 200 ml × 6 pack",
+  "shortName": "Classic Cold Brew",
+  "eyebrow": "SLOW STEEPED · READY TO DRINK",
+  "description": "A smooth, low-bitterness cold brew made for the days that start early and the breaks that run long.",
+  "priceInr": 540,
+  "mrpInr": 600,
+  "packSize": "6 bottles · 200 ml each",
+  "rating": 4.8,
+  "reviewCount": 236,
+  "benefits": ["Slow-steeped for 16 hours", "No added sugar or preservatives", "Ready to drink, wherever you are"],
+  "ingredients": "Water, 100% Arabica coffee. No added sugar, flavours or preservatives.",
+  "serving": "Enjoy chilled straight from the bottle, pour over ice, or add your favourite milk. Shake gently before opening.",
+  "faqs": [
+    {"q": "How much caffeine is in one bottle?", "a": "Each 200 ml bottle contains about 150 mg of caffeine. If you have a health concern, check with your doctor."},
+    {"q": "How should I store it?", "a": "Keep it refrigerated at 2–6°C. Once opened, finish within 7 days."},
+    {"q": "Does it contain dairy or added sugar?", "a": "No. It contains only water and Arabica coffee."},
+    {"q": "When will my order arrive?", "a": "Orders ship in 1–2 business days. Delivery usually takes 3–7 business days, depending on your pin code."}
+  ],
+  "reviews": [
+    {"name": "Ananya M.", "location": "Pune", "text": "Smooth, not too bitter, and genuinely easy to grab on my way out."},
+    {"name": "Karan S.", "location": "Bengaluru", "text": "The fridge staple I didn't know I needed. Great over ice."}
+  ]
+}

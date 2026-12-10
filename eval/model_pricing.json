@@ -1,0 +1,11 @@
+{
+  "provider": "OpenAI-compatible chat completions",
+  "model": "gpt-5.4-mini",
+  "input_usd_per_1m_tokens": 0.75,
+  "output_usd_per_1m_tokens": 4.5,
+  "usd_to_inr": 92.5,
+  "source_url": "https://developers.openai.com/api/docs/pricing",
+  "fx_source_url": "https://wise.com/in/currency-converter/usd-to-inr-rate/history",
+  "checked_on": "2026-12-10",
+  "note": "Standard text token pricing snapshot, USD/INR rounded to 92.50. Update if model or rates change."
+}

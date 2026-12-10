@@ -1,0 +1,25 @@
+{
+  "id": "hazelnut",
+  "name": "Daily Brew Hazelnut Cold Brew, 200 ml × 6 pack",
+  "shortName": "Hazelnut Cold Brew",
+  "eyebrow": "A LITTLE NUTTY · READY TO DRINK",
+  "description": "Slow-steeped coffee with a mellow hazelnut note for an easy, café-like pick-me-up at home.",
+  "priceInr": 600,
+  "mrpInr": 660,
+  "packSize": "6 bottles · 200 ml each",
+  "rating": 4.7,
+  "reviewCount": 118,
+  "benefits": ["Coffee steeped for 16 hours", "A gentle hazelnut flavour", "Chill, open and enjoy"],
+  "ingredients": "Water, Arabica coffee, natural hazelnut flavour. Contains tree nuts.",
+  "serving": "Serve cold over ice or pour over milk for a creamy hazelnut coffee. Shake gently before opening.",
+  "faqs": [
+    {"q": "Does it contain nuts?", "a": "Yes. It contains hazelnut flavour and is not suitable for people with a tree-nut allergy."},
+    {"q": "How should I store it?", "a": "Keep it refrigerated at 2–6°C. Once opened, finish within 7 days."},
+    {"q": "Is it sweetened?", "a": "This product has no added sugar. The hazelnut note comes from natural flavour."},
+    {"q": "When will my order arrive?", "a": "Orders ship in 1–2 business days. Delivery usually takes 3–7 business days, depending on your pin code."}
+  ],
+  "reviews": [
+    {"name": "Mira P.", "location": "Mumbai", "text": "A lovely hazelnut aroma without feeling like a dessert."},
+    {"name": "Dev R.", "location": "Ahmedabad", "text": "Easy morning coffee. I pour it over oat milk."}
+  ]
+}
